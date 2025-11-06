@@ -1,0 +1,7 @@
+# Exclude seller dashboard from deployment (local only)
+app/seller
+app/seller/**
+
+# Also exclude local environment files
+.env.local
+.env
