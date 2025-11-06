@@ -51,7 +51,7 @@ export default function HeroSection() {
           <span className="text-xs font-medium tracking-wide">Welcome to the future of gifting</span>
         </div>
 
-        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 fade-in-up stagger-1 bg-gradient-to-r from-foreground via-foreground to-primary/80 bg-clip-text text-transparent leading-tight px-4">
+        <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 fade-in-up stagger-1 bg-gradient-to-r from-foreground via-foreground to-primary/80 bg-clip-text text-transparent leading-tight sm:leading-tight md:leading-tight px-6 sm:px-4 break-words whitespace-normal max-w-full">
           We don't need an occasion to gift
         </h1>
 
